@@ -1,0 +1,6 @@
+Python 3.12.16
+pytest 8.4.2
+tiktoken 0.14.0
+Linux x86_64
+model name	: AMD EPYC 9V74 80-Core Processor
+CPU-only sandbox. Timings include Python call overhead. Tokenizer initialization and network are outside timed loops.
