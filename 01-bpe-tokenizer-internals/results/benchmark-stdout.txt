@@ -1,0 +1,301 @@
+{
+  "python": "3.12.16",
+  "tiktoken": "0.14.0",
+  "warmups_per_operation": 10,
+  "timed_iterations_per_operation": 1200,
+  "training_documents": 32,
+  "heldout_documents": 14,
+  "training_file_sha256": "22404c6f339219a4e9366bdb6fd8fd64aad1019eb949fcb7bbdb389f02c25936",
+  "heldout_file_sha256": "8b98a76b2a66d2efadfc4d5c0374c977853efe1b9f20cb78cb75daf0a90d633f",
+  "model_sha256": "b11993d250b0d6ef4eb3e997f26e5e3192d5aa7ebc9bb857a0cfbb0ae961813f",
+  "reference_rank_file_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+  "runs": {
+    "B0": {
+      "samples": 14,
+      "round_trips": 14,
+      "round_trip_rate": 1.0,
+      "observed_unknown_tokens": 0,
+      "errors": 0,
+      "utf8_bytes": 724,
+      "tokens": 724,
+      "bytes_per_token": 1.0,
+      "vocab_entries": 256,
+      "serialized_vocab_bytes": 256,
+      "vocab_format": "materialized byte table, IDs implicit",
+      "by_case": {
+        "english": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 103,
+          "tokens": 103
+        },
+        "hindi": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 147,
+          "tokens": 147
+        },
+        "telugu": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 195,
+          "tokens": 195
+        },
+        "normalization": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 62,
+          "tokens": 62
+        },
+        "emoji": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 45,
+          "tokens": 45
+        },
+        "unseen": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 65,
+          "tokens": 65
+        },
+        "code": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 55,
+          "tokens": 55
+        },
+        "json": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 52,
+          "tokens": 52
+        },
+        "empty": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 0,
+          "tokens": 0
+        }
+      },
+      "encode": {
+        "median_us": 0.381,
+        "p95_us": 0.531,
+        "peak_traced_python_bytes": 1067
+      },
+      "decode": {
+        "median_us": 5.3575,
+        "p95_us": 9.965,
+        "peak_traced_python_bytes": 597
+      }
+    },
+    "T1": {
+      "samples": 14,
+      "round_trips": 14,
+      "round_trip_rate": 1.0,
+      "observed_unknown_tokens": 0,
+      "errors": 0,
+      "utf8_bytes": 724,
+      "tokens": 420,
+      "bytes_per_token": 1.723809523809524,
+      "vocab_entries": 320,
+      "serialized_vocab_bytes": 10164,
+      "vocab_format": "canonical JSON including merge table",
+      "by_case": {
+        "english": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 103,
+          "tokens": 55
+        },
+        "hindi": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 147,
+          "tokens": 79
+        },
+        "telugu": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 195,
+          "tokens": 96
+        },
+        "normalization": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 62,
+          "tokens": 43
+        },
+        "emoji": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 45,
+          "tokens": 34
+        },
+        "unseen": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 65,
+          "tokens": 61
+        },
+        "code": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 55,
+          "tokens": 23
+        },
+        "json": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 52,
+          "tokens": 29
+        },
+        "empty": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 0,
+          "tokens": 0
+        }
+      },
+      "encode": {
+        "median_us": 60.019,
+        "p95_us": 165.134,
+        "peak_traced_python_bytes": 1592
+      },
+      "decode": {
+        "median_us": 3.996,
+        "p95_us": 6.189,
+        "peak_traced_python_bytes": 609
+      }
+    },
+    "C1": {
+      "samples": 14,
+      "round_trips": 14,
+      "round_trip_rate": 1.0,
+      "observed_unknown_tokens": 0,
+      "errors": 0,
+      "utf8_bytes": 724,
+      "tokens": 170,
+      "bytes_per_token": 4.258823529411765,
+      "vocab_entries": 200019,
+      "serialized_vocab_bytes": 3613922,
+      "vocab_format": "upstream rank file only",
+      "by_case": {
+        "english": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 103,
+          "tokens": 22
+        },
+        "hindi": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 147,
+          "tokens": 20
+        },
+        "telugu": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 195,
+          "tokens": 34
+        },
+        "normalization": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 62,
+          "tokens": 15
+        },
+        "emoji": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 45,
+          "tokens": 15
+        },
+        "unseen": {
+          "samples": 2,
+          "round_trips": 2,
+          "utf8_bytes": 65,
+          "tokens": 37
+        },
+        "code": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 55,
+          "tokens": 12
+        },
+        "json": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 52,
+          "tokens": 15
+        },
+        "empty": {
+          "samples": 1,
+          "round_trips": 1,
+          "utf8_bytes": 0,
+          "tokens": 0
+        }
+      },
+      "encode": {
+        "median_us": 2.163,
+        "p95_us": 4.707,
+        "peak_traced_python_bytes": 696
+      },
+      "decode": {
+        "median_us": 0.671,
+        "p95_us": 0.881,
+        "peak_traced_python_bytes": 572
+      }
+    }
+  },
+  "merge_sweep": [
+    {
+      "merge_budget": 0,
+      "learned_merges": 0,
+      "heldout_tokens": 724,
+      "serialized_bytes": 6583,
+      "training_ms": 0.060059
+    },
+    {
+      "merge_budget": 16,
+      "learned_merges": 16,
+      "heldout_tokens": 549,
+      "serialized_bytes": 7453,
+      "training_ms": 5.402226
+    },
+    {
+      "merge_budget": 32,
+      "learned_merges": 32,
+      "heldout_tokens": 491,
+      "serialized_bytes": 8336,
+      "training_ms": 11.043817
+    },
+    {
+      "merge_budget": 64,
+      "learned_merges": 64,
+      "heldout_tokens": 420,
+      "serialized_bytes": 10164,
+      "training_ms": 18.532387
+    },
+    {
+      "merge_budget": 128,
+      "learned_merges": 128,
+      "heldout_tokens": 332,
+      "serialized_bytes": 14063,
+      "training_ms": 31.710629
+    },
+    {
+      "merge_budget": 512,
+      "learned_merges": 325,
+      "heldout_tokens": 188,
+      "serialized_bytes": 27483,
+      "training_ms": 52.147313
+    }
+  ],
+  "gates": {
+    "all_round_trips": true,
+    "no_unknowns_or_errors": true,
+    "deterministic_json": true,
+    "target_fewer_tokens_than_bytes": true
+  }
+}
