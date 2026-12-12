@@ -1,0 +1,16 @@
+[
+  {"case":"english","text":"UPI payment for order 9031 has been received."},
+  {"case":"english","text":"Open the support ticket and check the confirmation status."},
+  {"case":"hindi","text":"नमस्ते, आपका भुगतान लंबित है।"},
+  {"case":"hindi","text":"कृपया टिकट की पुष्टि करें।"},
+  {"case":"telugu","text":"నమస్కారం, మీ చెల్లింపు విజయవంతమైంది."},
+  {"case":"telugu","text":"దయచేసి టికెట్ స్థితి నిర్ధారించండి."},
+  {"case":"normalization","text":"Café and Café share a receipt."},
+  {"case":"normalization","text":"á á समानంగా?"},
+  {"case":"emoji","text":"Build 👩🏽‍💻 receipt ✅, rail 🚆."},
+  {"case":"unseen","text":"ᚠᚢ جمعة 🧑🏿‍🚀 𐐷"},
+  {"case":"unseen","text":"བོད་སྐད་ 🪷"},
+  {"case":"code","text":"def payment_status(ticket_id): return status[ticket_id]"},
+  {"case":"json","text":"{\"order_id\":9031,\"status\":\"received\",\"method\":\"upi\"}"},
+  {"case":"empty","text":""}
+]
