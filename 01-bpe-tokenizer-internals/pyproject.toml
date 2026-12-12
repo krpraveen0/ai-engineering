@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bpe-tokenizer-internals-lab"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+lab = ["pytest>=8,<9", "tiktoken==0.14.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
