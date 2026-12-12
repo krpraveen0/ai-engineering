@@ -1,0 +1,32 @@
+UPI payment for order 1042 has been received.
+UPI payment for order 2084 has been received.
+UPI payment for order 3126 has been received.
+UPI payment for order 4168 was pending.
+Payment for order 6789 is pending confirmation.
+Open the support ticket and check the payment status.
+Open the support ticket and check the order status.
+The support ticket has been closed after confirmation.
+कृपया भुगतान की स्थिति जांचें।
+भुगतान की स्थिति लंबित है।
+कृपया टिकट की स्थिति जांचें।
+कृपया भुगतान की पुष्टि करें।
+नमस्ते, आपका भुगतान प्राप्त हुआ।
+नमस्ते, आपका टिकट तैयार है।
+దయచేసి చెల్లింపు స్థితి చూడండి.
+దయచేసి టికెట్ స్థితి చూడండి.
+చెల్లింపు విజయవంతమైంది.
+నమస్కారం, మీ చెల్లింపు అందింది.
+నమస్కారం, మీ టికెట్ సిద్ధంగా ఉంది.
+café confirms your café receipt.
+Café confirms your Café receipt.
+café and café can use different bytes.
+Train 🚆 is running; arrival confirmed ✅.
+Build 👩🏽‍💻 passed; status confirmed ✅.
+Build 👩🏽‍💻 pending; receipt later.
+def payment_status(order_id): return status[order_id]
+def ticket_status(ticket_id): return status[ticket_id]
+def order_status(order_id): return pending[order_id]
+{"order_id":1042,"status":"pending","method":"upi"}
+{"order_id":2084,"status":"received","method":"upi"}
+{"ticket_id":3126,"status":"pending","method":"web"}
+{"ticket_id":4168,"status":"closed","method":"web"}
