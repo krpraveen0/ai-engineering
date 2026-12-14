@@ -2,8 +2,8 @@
 
 Compare two agent variants on the same 24 synthetic cases. Aggregate billable events by task and divide by the cases that passed at the cutoff.
 
-1. In GitHub, open this directory or clone the repository with `git clone https://github.com/krpraveen0/ai-engineering.git`.
-2. In the cloned repository, change to `labs/production-ai-agents-on-aws/02-cost-per-success`.
+1. In GitHub, open this directory or clone the repository with `git clone --branch lab/ai-engineering-learning-lab --single-branch https://github.com/krpraveen0/ai-engineering.git`.
+2. From the directory where you ran the clone command, change to `ai-engineering/production-ai-agents-on-aws/02-cost-per-success`.
 3. Run the lab with Python 3.12. It needs no packages.
 
 ```bash
