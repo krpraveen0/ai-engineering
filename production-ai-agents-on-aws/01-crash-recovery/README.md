@@ -2,8 +2,8 @@
 
 A ticket service commits a write before a workflow can save its receipt. Compare replay with a plain write and replay with a stable action ID.
 
-1. In GitHub, open this directory or clone the repository with `git clone https://github.com/krpraveen0/ai-engineering.git`.
-2. In the cloned repository, change to `labs/production-ai-agents-on-aws/01-crash-recovery`.
+1. In GitHub, open this directory or clone the repository with `git clone --branch lab/ai-engineering-learning-lab --single-branch https://github.com/krpraveen0/ai-engineering.git`.
+2. From the directory where you ran the clone command, change to `ai-engineering/production-ai-agents-on-aws/01-crash-recovery`.
 3. Run the lab with Python 3.12. It needs no packages.
 
 ```bash
