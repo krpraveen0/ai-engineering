@@ -1,0 +1,17 @@
+test_barrier_synchronises_independent_prepares (test_ticket_machine.TicketContractTests.test_barrier_synchronises_independent_prepares) ... ok
+test_clean_trace_and_exact_event_history (test_ticket_machine.TicketContractTests.test_clean_trace_and_exact_event_history) ... ok
+test_commit_predicate_ablation (test_ticket_machine.TicketContractTests.test_commit_predicate_ablation) ... ok
+test_exhaustive_transition_oracle (test_ticket_machine.TicketContractTests.test_exhaustive_transition_oracle) ... ok
+test_interleaved_redelivery (test_ticket_machine.TicketContractTests.test_interleaved_redelivery) ... ok
+test_payload_validation_and_precedence (test_ticket_machine.TicketContractTests.test_payload_validation_and_precedence) ... ok
+test_rejection_mix_and_exact_event_history (test_ticket_machine.TicketContractTests.test_rejection_mix_and_exact_event_history) ... ok
+test_replay_checks_types_and_empty_history (test_ticket_machine.TicketContractTests.test_replay_checks_types_and_empty_history) ... ok
+test_replay_compatibility (test_ticket_machine.TicketContractTests.test_replay_compatibility) ... ok
+test_revision_validation_and_precedence (test_ticket_machine.TicketContractTests.test_revision_validation_and_precedence) ... ok
+test_same_version_race_both_commit_orders (test_ticket_machine.TicketContractTests.test_same_version_race_both_commit_orders) ... ok
+test_transition_is_pure_and_repeatable (test_ticket_machine.TicketContractTests.test_transition_is_pure_and_repeatable) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.008s
+
+OK
